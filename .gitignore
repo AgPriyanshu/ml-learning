@@ -147,6 +147,10 @@ notebook/templates/*.html
 *.egg-info
 
 .venv
+.venv/
+venv/
+env/
+ENV/
 virtual-env
 *.jpg
 
@@ -170,3 +174,4 @@ wandb
 
 # SSRS
 SSRS
+models
